@@ -1,4 +1,4 @@
-<p align="center"><a href="https://fresns.org" target="_blank"><img src="https://assets.fresns.com/images/logos/fresns.png" width="300"></a></p>
+<p align="center"><a href="https://fresns.org" target="_blank"><img src="https://assets.fresns.org/images/logos/fresns.png" width="300"></a></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/PHP-%5E8.0-blueviolet" alt="PHP">
@@ -30,7 +30,7 @@ php artisan vendor:publish --provider="Fresns\ThemeManager\Providers\ThemeServic
 
 ## Dev Docs
 
-[https://docs.fresns.com/clients/sdk/theme/](https://docs.fresns.com/clients/sdk/theme/)
+[https://docs.fresns.org/clients/sdk/theme/](https://docs.fresns.org/clients/sdk/theme/)
 
 ## Contributing
 
